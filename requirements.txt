@@ -1,0 +1,5 @@
+Telethon==1.45.0
+python-dotenv==1.2.1
+cryptg==0.6.1
+mutagen==1.47.0
+colorama==0.4.6

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trackhaul"
+version = "0.1.0"
+description = "Telegram album downloader"
+readme = "README.md"
+requires-python = ">=3.13"
+dynamic = ["dependencies"]
+
+[project.scripts]
+trackhaul = "app:cli"
+
+[tool.setuptools]
+py-modules = ["album_files", "app", "auth", "config", "telegram_io"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
